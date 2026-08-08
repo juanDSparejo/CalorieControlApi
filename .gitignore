@@ -1,0 +1,73 @@
+# =========================
+# .NET
+# =========================
+
+bin/
+obj/
+
+# =========================
+# Visual Studio
+# =========================
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Visual Studio Code
+# =========================
+
+.vscode/
+
+# =========================
+# Rider / JetBrains
+# =========================
+
+.idea/
+*.sln.iml
+
+# =========================
+# NuGet
+# =========================
+
+*.nupkg
+*.snupkg
+
+# =========================
+# Archivos temporales
+# =========================
+
+*.tmp
+*.temp
+*.log
+
+# =========================
+# Sistema operativo
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Variables de entorno
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Archivos de configuración
+# =========================
+
+appsettings.Local.json
+
+# =========================
+# Certificados de desarrollo
+# =========================
+
+*.pfx
+*.p12
