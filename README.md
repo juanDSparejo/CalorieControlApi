@@ -1,3 +1,11 @@
+##### LINK VIDEO
+
+---
+
+https://drive.google.com/file/d/1l1LhHQqIsoTp23MET-P42f8cwk8XGjlP/view?usp=drivesdk
+
+---
+
 # CalorieControlAPI
 
 API REST desarrollada en **.NET** para el control y seguimiento del consumo de calorías a corto mediano y largo plazo.
@@ -236,6 +244,20 @@ Por ejemplo:
 Peso: 70.50 kg
 Estatura: 1.75 m
 
+El IdObjetivo:
+
+ID 1 bajar de peso
+ID 2 mantener peso
+ID 3 subir de peso
+
+IdActividadFisica:
+
+ID 1 sedentario
+ID 2 ligero
+ID 3 moderado
+ID 4 intenso
+ID 5 muy intenso
+
 ## Análisis de comidas con IA
 
 La funcionalidad principal de la demo es el análisis de fotografías mediante Gemini.
@@ -335,15 +357,15 @@ La funcionalidad principal funciona de la siguiente manera:
           ¿Desea guardar?
              /       \
            NO         SÍ
-           │           │
-           │           ▼
-           │      Selecciona
-           │      tipo comida
-           │           │
-           │           ▼
-           │      MariaDB
-           │           │
-           └───────────┘
+                      │
+                      ▼
+                 Selecciona
+                 tipo comida
+                      │
+                      ▼
+                  MariaDB
+                      │
+          └───────────┘
 
 # Funcionalidades futuras
 
